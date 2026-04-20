@@ -1,0 +1,13 @@
+PHARMACOKINETIC ANALYSIS SUMMARY
+================================
+Drug Dose: 100 mg (IV bolus)
+Elimination Rate: 0.1 /hr
+
+AUC (0-24h):
+  Plasma:        913.9 mg·hr/L
+  Healthy Liver: 295.9 mg·hr/L
+  Tumor:         191.1 mg·hr/L
+
+Tumor Targeting Efficiency:
+  Tumor/Liver Ratio: 0.65
+  Tumor/Plasma Ratio: 0.21
